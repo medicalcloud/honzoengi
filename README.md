@@ -1,8 +1,8 @@
 # 本草衍義 原文・現代語訳
 
-宋の寇宗奭の『本草衍義』二十巻の原文を、序例の段落と薬（見出し）ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳を付けて、人にも機械にも読みやすい形にしたもの。
+宋の寇宗奭の『本草衍義』二十巻の原文を、序例の段落と薬（見出し）ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳、英訳を付けて、人にも機械にも読みやすい形にしたもの。
 
-全512単位について、句読点つきの原文、校異・校訂、日本語訳（原文の訳）がそろっている。英訳と解説はない。
+全512単位について、句読点つきの原文、校異・校訂、日本語訳（原文の訳）、英訳（日本語訳と同じ内容の英語版）がそろっている。解説はない。
 
 ## 構成
 
@@ -12,6 +12,7 @@ kanNN/          巻（kan00 提要・序、kan01〜kan03 序例上・中・下�
   NNN.md        原文（句読点つき）＋校異・校訂（提要・序と薬の単位）
   pNNN.md       同上（序例の段落の単位）
   NNN.ja.md / pNNN.ja.md   日本語訳：原文の訳
+  NNN.en.md / pNNN.en.md   英訳：同じ内容の英語版
 ```
 
 - kan00：提要（001）と陸心源の序（002）。
@@ -34,7 +35,7 @@ kanNN/          巻（kan00 提要・序、kan01〜kan03 序例上・中・下�
 | title | 単位の題 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
 
 ### 訳の書き方
 
@@ -43,6 +44,7 @@ kanNN/          巻（kan00 提要・序、kan01〜kan03 序例上・中・下�
 - 底本の字が疑わしいところ、他の資料の字で読んだところは、訳の〔 〕に記した。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
 - 訳は、原文から訳し直した独立の訳と突き合わせる再検討を2回行い、見つかった誤りを直した（一回目64か所、二回目1件）。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。原文にない字を補った所は [ ] に入れた。英訳は2回のチェック（型の一斉点検、独立の訳・他の資料との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -72,11 +74,11 @@ kanNN/          巻（kan00 提要・序、kan01〜kan03 序例上・中・下�
 ## 権利とライセンス
 
 - **古典の文**（寇宗奭『本草衍義』の本文）：パブリックドメイン。電子テキストは中醫笈成・漢籍リポジトリによる。
-- **このプロジェクトで新しく書いたもの**（校異・校訂の説明、日本語訳、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
+- **このプロジェクトで新しく書いたもの**（校異・校訂の説明、日本語訳、英訳、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
 - 訳は LLM によるもので、誤りがありうる。臨床に用いる判断の根拠にはしないこと。
 
 ---
 
 ## English summary
 
-Structured edition of the *Bencao yanyi* (*Extended Meanings of the Materia Medica*) by Kou Zongshi (Song), based on the Zhongyi jicheng transcription (Yuan reprint of the 1119 Song edition), divided into 512 units (preface paragraphs and drug entries), with textual notes collated against the *Zhenglei bencao* (Sibu congkan edition) and the *Tujing yanyi bencao* (Daozang edition), and Japanese translations. No English translation is included. The translations were checked twice against independent re-translations. Some editorial decisions still await the author's review. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Bencao yanyi* (*Extended Meanings of the Materia Medica*) by Kou Zongshi (Song), based on the Zhongyi jicheng transcription (Yuan reprint of the 1119 Song edition), divided into 512 units (preface paragraphs and drug entries), with textual notes collated against the *Zhenglei bencao* (Sibu congkan edition) and the *Tujing yanyi bencao* (Daozang edition), and Japanese and English translations. The Japanese translations were checked twice against independent re-translations, and the English translations went through two rounds of checking. Some editorial decisions still await the author's review. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
